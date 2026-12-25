@@ -2,3 +2,6 @@
 link/.zshenv
 Brewfile.lock.json
 Gofile
+
+# module .env files are tracked (the global gitignore excludes .env)
+!/*/.env
