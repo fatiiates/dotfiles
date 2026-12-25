@@ -30,6 +30,9 @@ function install_brew_packages() {
     brew update
     brew bundle
 
+    # zsh ignores completions under a group-writable directory
+    chmod go-w "$(brew --prefix)/share"
+
     done_msg "installing brew packages"
 }
 

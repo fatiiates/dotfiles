@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# extra completions from Homebrew's zsh-completions (must come before compinit)
+fpath+=(/opt/homebrew/share/zsh-completions)
+
 autoload -U compinit; compinit
 
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.

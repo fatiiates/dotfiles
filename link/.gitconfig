@@ -1,5 +1,6 @@
 [core]
 	editor = code --wait
+	excludesfile = ~/.gitignore
 [user]
 	name = fatiiates
 	email = fatiiates@gmail.com
